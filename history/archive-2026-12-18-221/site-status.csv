@@ -1,0 +1,26 @@
+checked_at,url,final_url,http_status,content_type,error
+2026-12-18T21:48:01+00:00,https://saba.ye,https://www.saba.ye/,403,text/html,Forbidden
+2026-12-18T21:48:01+00:00,https://saba.ye/en,https://www.saba.ye/en,403,text/html,Forbidden
+2026-12-18T21:48:01+00:00,https://mmy.ye,,0,,timed out
+2026-12-18T21:48:01+00:00,https://althawrah.ye,https://althawrah.ye,200,text/html,
+2026-12-18T21:48:01+00:00,https://alsyasiah.ye,https://alsyasiah.ye,206,text/html,
+2026-12-18T21:48:01+00:00,https://sanaaradio.net.ye,,0,,timed out
+2026-12-18T21:48:01+00:00,https://yemen-tv.net.ye,,0,,timed out
+2026-12-18T21:48:01+00:00,https://alsahattv.com.ye,https://alsahattv.com.ye,200,text/html,
+2026-12-18T21:48:01+00:00,https://www.sohobcom.ye/ar,,0,,timed out
+2026-12-18T21:48:02+00:00,https://www.sohobcom.ye/en,,0,,timed out
+2026-12-18T21:48:02+00:00,https://api.munsif.gov.ye/,,0,,timed out
+2026-12-18T21:48:02+00:00,https://awqaf.gov.ye/,https://awqaf.gov.ye/,200,text/html,
+2026-12-18T21:48:05+00:00,https://cediu.gov.ye/,https://cediu.gov.ye/,200,text/html,
+2026-12-18T21:48:05+00:00,https://cyber.sis.gov.ye/,https://cyber.sis.gov.ye/,200,text/html,
+2026-12-18T21:48:06+00:00,https://gcrb.gov.ye/,https://gcrb.gov.ye/,200,text/html,
+2026-12-18T21:48:06+00:00,https://haj.gov.ye/,https://haj.gov.ye/,200,text/html,
+2026-12-18T21:48:08+00:00,https://mmy.gov.ye/,https://mmy.gov.ye/,206,text/html,
+2026-12-18T21:48:09+00:00,https://services.mofa.gov.ye/,https://services.mofa.gov.ye/,200,text/html,
+2026-12-18T21:48:11+00:00,https://tax.gov.ye/,https://tax.gov.ye/,200,text/html,
+2026-12-18T21:48:11+00:00,https://tclms.tax.gov.ye/,https://tclms.tax.gov.ye/,200,text/html,
+2026-12-18T21:48:11+00:00,https://www.awqaf.gov.ye/,https://www.awqaf.gov.ye/,200,text/html,
+2026-12-18T21:48:11+00:00,https://www.gcrb.gov.ye/,https://www.gcrb.gov.ye/,200,text/html,
+2026-12-18T21:48:11+00:00,https://www.subs.gcrb.gov.ye/,https://www.subs.gcrb.gov.ye/,206,text/html,
+2026-12-18T21:48:11+00:00,https://www.tax.gov.ye/,https://tax.gov.ye/,200,text/html,
+2026-12-18T21:48:12+00:00,https://www.tclms.tax.gov.ye/,https://www.tclms.tax.gov.ye/,200,text/html,
