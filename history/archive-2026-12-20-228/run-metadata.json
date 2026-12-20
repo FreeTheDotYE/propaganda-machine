@@ -1,0 +1,44 @@
+{
+  "archive": {
+    "archive_count": 83,
+    "clean_wget_outcomes": 25,
+    "manifest_bytes": 198833960,
+    "manifest_rows": 83,
+    "non_clean_wget_outcomes": 58,
+    "response_records": 4113,
+    "revisit_records": 2846,
+    "warc_bytes": 198833960
+  },
+  "coverage": {
+    "accumulated_inventory": 699,
+    "candidates": 699,
+    "complete_failures": 0,
+    "empty_captures": 6,
+    "excluded_candidates": 31,
+    "hard_limit_fallbacks": 4,
+    "selected_candidate_hosts": 73,
+    "selected_targets": 83,
+    "targets_with_records": 77,
+    "unreachable_candidates": 595
+  },
+  "metadata_schema_version": "2.0.0",
+  "methodology_version": "2.0.0",
+  "run": {
+    "captured_at": "20261220T170555Z",
+    "workflow_commit": "e762f9cb5ed5e53b0605164a6e42c863cd1839d7",
+    "workflow_run_id": "50653895654"
+  },
+  "sha256": {
+    "accumulated_inventory": "22f2304d73f257590ca46cfce6f9f02bbaf78e478b9a4cede9caed01ae8ace04",
+    "discovery": "c54d5a827521f79373ef765fa25b15ed7b36bf65fec3e7f68a7be3438dca5ac7",
+    "manifest": "1fd41b3430d883f27869a86ef68c2c70520f323e3d66d60ef203e9c725eaa4f1",
+    "methodology": "a8cb6c37dfb506c4d484271cc485c928be7a091fc1d138d68ae28e58833bdc57",
+    "pinned_inventory": "d3ea5459bd019ad52cde61362a8859c921ff4033113e2a32d888d93434e87b29",
+    "selected_targets": "acb76fc24063b1612fe926a311f765ffd272ff70dfd4242130bc4d81e86f8091"
+  },
+  "vantage": {
+    "classification": "external-public-web-vantage-outside-yemen",
+    "provider": "GitHub Actions",
+    "runner": "ubuntu-latest"
+  }
+}
