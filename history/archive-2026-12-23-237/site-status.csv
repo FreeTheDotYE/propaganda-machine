@@ -1,0 +1,31 @@
+checked_at,url,final_url,http_status,content_type,error
+2026-12-23T22:46:30+00:00,https://saba.ye,https://www.saba.ye/,403,text/html,Forbidden
+2026-12-23T22:46:30+00:00,https://saba.ye/en,https://www.saba.ye/en,403,text/html,Forbidden
+2026-12-23T22:46:30+00:00,https://mmy.ye,https://www.mmy.ye/,200,text/html,
+2026-12-23T22:46:30+00:00,https://althawrah.ye,,0,,timed out
+2026-12-23T22:46:30+00:00,https://alsyasiah.ye,https://alsyasiah.ye,206,text/html,
+2026-12-23T22:46:30+00:00,https://sanaaradio.net.ye,https://sanaaradio.net.ye,403,text/html,Forbidden
+2026-12-23T22:46:30+00:00,https://yemen-tv.net.ye,https://yemen-tv.net.ye,403,text/html,Forbidden
+2026-12-23T22:46:30+00:00,https://alsahattv.com.ye,https://alsahattv.com.ye,200,text/html,
+2026-12-23T22:46:30+00:00,https://www.sohobcom.ye/ar,,0,,timed out
+2026-12-23T22:46:30+00:00,https://www.sohobcom.ye/en,,0,,timed out
+2026-12-23T22:46:31+00:00,https://api.munsif.gov.ye/,https://api.munsif.gov.ye/,200,text/html,
+2026-12-23T22:46:31+00:00,https://authmohe.gov.ye/,https://authmohe.gov.ye/,200,text/html,
+2026-12-23T22:46:32+00:00,https://awqaf.gov.ye/,https://awqaf.gov.ye/,200,text/html,
+2026-12-23T22:46:32+00:00,http://cediu.gov.ye/,http://cediu.gov.ye/,200,text/html,
+2026-12-23T22:46:32+00:00,https://cyber.sis.gov.ye/,https://cyber.sis.gov.ye/,200,text/html,
+2026-12-23T22:46:33+00:00,https://gabpd.gov.ye/,https://gabpd.gov.ye/,200,text/html,
+2026-12-23T22:46:33+00:00,https://gcrb.gov.ye/,https://gcrb.gov.ye/,200,text/html,
+2026-12-23T22:46:33+00:00,https://haj.gov.ye/,https://haj.gov.ye/,200,text/html,
+2026-12-23T22:46:33+00:00,https://meoh.gov.ye/,https://meoh.gov.ye/,206,text/html,
+2026-12-23T22:46:34+00:00,https://mmy.gov.ye/,https://mmy.gov.ye/,206,text/html,
+2026-12-23T22:46:34+00:00,https://services.mofa.gov.ye/,https://services.mofa.gov.ye/,200,text/html,
+2026-12-23T22:46:34+00:00,https://tax.gov.ye/,https://tax.gov.ye/,200,text/html,
+2026-12-23T22:46:34+00:00,https://tclms.tax.gov.ye/,https://tclms.tax.gov.ye/,200,text/html,
+2026-12-23T22:46:35+00:00,https://www.awqaf.gov.ye/,https://www.awqaf.gov.ye/,200,text/html,
+2026-12-23T22:46:35+00:00,https://www.gcrb.gov.ye/,https://www.gcrb.gov.ye/,200,text/html,
+2026-12-23T22:46:35+00:00,https://www.meoh.gov.ye/,https://meoh.gov.ye/,206,text/html,
+2026-12-23T22:46:35+00:00,http://www.nic.gov.ye/,https://www.nic.gov.ye:443/,200,text/html,
+2026-12-23T22:46:36+00:00,https://www.subs.gcrb.gov.ye/,https://www.subs.gcrb.gov.ye/,206,text/html,
+2026-12-23T22:46:36+00:00,https://www.tax.gov.ye/,https://tax.gov.ye/,200,text/html,
+2026-12-23T22:46:36+00:00,https://www.tclms.tax.gov.ye/,https://www.tclms.tax.gov.ye/,200,text/html,
